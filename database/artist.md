@@ -150,6 +150,7 @@ example:
 | mib yoshikazu | ミブヨシカズ | | |
 | moeno yukiji | 萠乃雪路 | | |
 | totoki | 十時 | | |
+| terane kos | てらねこす | | |
 
 <!--TEMPLATE:
 |  |  |  |  |
