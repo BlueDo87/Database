@@ -43,6 +43,7 @@ example:
 | margaret els | 瑪格麗特·艾爾斯 | マーガレット・エルス, `p:tsuihou sareta cheat fuyo majutsushi` |  |
 | tsukimi shimakoshi | 嶌越月望 | `p:limelight lemonade jam` |  |
 | ena harumi | 陽見恵凪 | `p:limelight lemonade jam` |  |
+| ritsu usuba | 薄葉律 | `p:blue archive` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
