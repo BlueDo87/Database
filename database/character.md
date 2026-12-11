@@ -38,9 +38,11 @@ example:
 | quinella | 葵妮拉 | `p:sword art online`，Administrator |  |
 | alina clover | 亞莉納·可洛瓦 | `p:girumasu` |  |
 | kris argent | 庫琉絲·亞爾根 | `p:nageki no bourei ha intai shitai`<br>![](https://wall.bahamut.com.tw/ct/60/GWDm4XDHF5xSPz0lSUBgSHJdOG3iiPMTkGdjc9oOlqnuBrG1Txd1g.JPG) |  |
-| anju nabari | 隠 杏珠 | `p:limelight lemonade jam`<br>![](https://www.yuzu-soft.com/products/lllj/images/mainchara/chara02/cos01.png) |  |
+| anju nabari | 隠杏珠 | `p:limelight lemonade jam`<br>![](https://www.yuzu-soft.com/products/lllj/images/mainchara/chara02/cos01.png) |  |
 | amagai ruka | 雨海ルカ | |  |
 | margaret els | 瑪格麗特·艾爾斯 | マーガレット・エルス, `p:tsuihou sareta cheat fuyo majutsushi` |  |
+| tsukimi shimakoshi | 嶌越月望 | `p:limelight lemonade jam` |  |
+| ena harumi | 陽見恵凪 | `p:limelight lemonade jam` |  |
 
 <!--TEMPLATE: 
 |  |  |  |  |
