@@ -151,6 +151,7 @@ example:
 | moeno yukiji | 萠乃雪路 | | |
 | totoki | 十時 | | |
 | terane kos | てらねこす | | |
+| yoiduki mashiro | 宵月ましろ | | |
 
 <!--TEMPLATE:
 |  |  |  |  |
