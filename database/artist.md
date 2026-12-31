@@ -152,6 +152,7 @@ example:
 | totoki | 十時 | | |
 | terane kos | てらねこす | | |
 | yoiduki mashiro | 宵月ましろ | | |
+| takaetsu | タカエツ | | |
 
 <!--TEMPLATE:
 |  |  |  |  |
